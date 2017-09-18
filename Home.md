@@ -114,7 +114,7 @@ glade file:
 `</interface>`
 
 code:
-    `window = GTK_WINDOW (gtk_builder_get_object (builder, "window"));` 
+    `window = GTK_WINDOW (gtk_builder_get_object (builder, "window"));` \n
     `g_signal_connect (G_OBJECT (window), "delete_event", G_CALLBACK (CloseAppWindow), NULL);` 
     `GtkBox   *box  = GTK_BOX (gtk_builder_get_object (builder, "box"));` 
     `GtkStack *stack= GTK_STACK (gtk_builder_get_object (builder, "stack"));` 
