@@ -11,20 +11,20 @@ how to use PnlMultiPaned:
     `gtk_container_add (GTK_CONTAINER (window), pwef);`
 
     `btn=gtk_button_new();_`
-    `gtk_button_set_label(table,"1");`
-    `gtk_container_add (GTK_CONTAINER (pwef), table);`
+    `gtk_button_set_label(btn,"1");`
+    `gtk_container_add (GTK_CONTAINER (pwef), btn);`
 
     `btn=gtk_button_new();`
-    `gtk_button_set_label(table,"2");`
-    `gtk_container_add (GTK_CONTAINER (pwef), table);`
+    `gtk_button_set_label(btn,"2");`
+    `gtk_container_add (GTK_CONTAINER (pwef), btn);`
 
     `btn=gtk_button_new();`
-    `gtk_button_set_label(table,"3");`
-    `gtk_container_add (GTK_CONTAINER (pwef), table);`
+    `gtk_button_set_label(btn,"3");`
+    `gtk_container_add (GTK_CONTAINER (pwef), btn);`
 
     `btn=gtk_button_new();`
-    `gtk_button_set_label(table,"4");`
-    `gtk_container_add (GTK_CONTAINER (pwef), table);`
+    `gtk_button_set_label(btn,"4");`
+    `gtk_container_add (GTK_CONTAINER (pwef), btn);`
 
 how to use PnlMultiPaned:PnlTabStrip
 glade file:
