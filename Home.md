@@ -114,11 +114,11 @@ glade file:
 `</interface>`
 
 code:
-    `window = GTK_WINDOW (gtk_builder_get_object (builder, "window"));`
-    `g_signal_connect (G_OBJECT (window), "delete_event", G_CALLBACK (CloseAppWindow), NULL);`
-    `GtkBox   *box  = GTK_BOX (gtk_builder_get_object (builder, "box"));`
-    `GtkStack *stack= GTK_STACK (gtk_builder_get_object (builder, "stack"));`
-    `PnlTabStrip *tabstrip=pnl_tab_strip_new();`
-    `pnl_tab_strip_set_stack(tabstrip,stack);`
-    `pnl_tab_strip_set_style(tabstrip,PNL_TAB_BOTH);`
-    `gtk_box_pack_start(box,tabstrip,TRUE,TRUE,1);`
+    `window = GTK_WINDOW (gtk_builder_get_object (builder, "window"));` 
+    `g_signal_connect (G_OBJECT (window), "delete_event", G_CALLBACK (CloseAppWindow), NULL);` 
+    `GtkBox   *box  = GTK_BOX (gtk_builder_get_object (builder, "box"));` 
+    `GtkStack *stack= GTK_STACK (gtk_builder_get_object (builder, "stack"));` 
+    `PnlTabStrip *tabstrip=pnl_tab_strip_new();` 
+    `pnl_tab_strip_set_stack(tabstrip,stack);` 
+    `pnl_tab_strip_set_style(tabstrip,PNL_TAB_BOTH);` 
+    `gtk_box_pack_start(box,tabstrip,TRUE,TRUE,1);` 
